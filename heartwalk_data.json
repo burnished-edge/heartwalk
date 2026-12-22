@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:06:16Z",
+  "updated_at": "2026-12-22T13:34:10Z",
   "walkers": [
     {
       "teamName": "Fight On, Log On",
@@ -20311,6 +20311,29 @@
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=968855&fr_id=13179"
     },
     {
+      "teamName": "OHNS",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32302325&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32302325",
+      "teamId": "965379",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Miranda",
+        "screenname": null,
+        "first": "Diana"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32302325&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=965379&fr_id=13179"
+    },
+    {
       "teamName": "UCLAH-RR - Center of the Heart",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -29187,6 +29210,29 @@
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32475559&fr_id=13179",
       "status": "active",
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=997915&fr_id=13179"
+    },
+    {
+      "teamName": "Stroke Team",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "10000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32328283&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32328283",
+      "teamId": "956832",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Martinez Garcia",
+        "screenname": null,
+        "first": "Guadalupe"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32328283&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=956832&fr_id=13179"
     },
     {
       "teamName": "One Metro",
@@ -41885,6 +41931,29 @@
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=999707&fr_id=13179"
     },
     {
+      "teamName": "UCLAH AMB-OPS-CCN - Good Sole Hunting",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "5000",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32517315&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32517315",
+      "teamId": "969028",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Salmeron",
+        "screenname": null,
+        "first": "Katherine"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32517315&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=969028&fr_id=13179"
+    },
+    {
       "teamName": "Kaiser Baldwin Park - Strides Against Stroke",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -42736,6 +42805,29 @@
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=965301&fr_id=13179"
     },
     {
+      "teamName": null,
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32300232&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32300232",
+      "teamId": null,
+      "name": {
+        "isAnonymous": "false",
+        "last": "Collins",
+        "screenname": null,
+        "first": "Keith"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32300232&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": null
+    },
+    {
       "teamName": "Team Cisco Los Angeles",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -43079,6 +43171,29 @@
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=30431660&fr_id=13179",
       "status": "active",
       "teamPageUrl": null
+    },
+    {
+      "teamName": "Gensler LA",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "500000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "65030",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32274528&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32274528",
+      "teamId": "971703",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Farrell",
+        "screenname": null,
+        "first": "Kelly"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32274528&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=971703&fr_id=13179"
     },
     {
       "teamName": "UCLAH-FPG - HOPE in Heart Failure Care",
@@ -52833,6 +52948,29 @@
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=964054&fr_id=13179"
     },
     {
+      "teamName": "Heart &amp; Revenue in motion",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32477449&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32477449",
+      "teamId": "997915",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Flores",
+        "screenname": null,
+        "first": "Mary"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32477449&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=997915&fr_id=13179"
+    },
+    {
       "teamName": "Pump It Up!",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -55154,6 +55292,29 @@
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32483444&fr_id=13179",
       "status": "active",
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=998956&fr_id=13179"
+    },
+    {
+      "teamName": "AACN Chapter at UCLA",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32513861&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32513861",
+      "teamId": "977478",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Le",
+        "screenname": null,
+        "first": "Michael"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32513861&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=977478&fr_id=13179"
     },
     {
       "teamName": "For Norman",
@@ -58602,6 +58763,29 @@
       },
       "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32428801&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": null
+    },
+    {
+      "teamName": null,
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32204023&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32204023",
+      "teamId": null,
+      "name": {
+        "isAnonymous": "false",
+        "last": "Pemasa",
+        "screenname": null,
+        "first": "Natasha"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32204023&fr_id=13179",
       "status": "active",
       "teamPageUrl": null
     },
@@ -66656,6 +66840,29 @@
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=971798&fr_id=13179"
     },
     {
+      "teamName": null,
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "10000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32503782&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32503782",
+      "teamId": null,
+      "name": {
+        "isAnonymous": "false",
+        "last": "Fox",
+        "screenname": null,
+        "first": "Ryan"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32503782&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": null
+    },
+    {
       "teamName": "UCLAH-WV - ASCending Hearts",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -68126,6 +68333,29 @@
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32516856&fr_id=13179",
       "status": "active",
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=975532&fr_id=13179"
+    },
+    {
+      "teamName": null,
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "10000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32514981&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32514981",
+      "teamId": null,
+      "name": {
+        "isAnonymous": "false",
+        "last": "Galaviz",
+        "screenname": null,
+        "first": "Sarah"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32514981&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": null
     },
     {
       "teamName": "Hearts for Health",
@@ -70359,6 +70589,29 @@
       "teamPageUrl": null
     },
     {
+      "teamName": "PMI CCMG HONEY BUNCHES",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "25000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32225527&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32225527",
+      "teamId": "961890",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Davoodian",
+        "screenname": null,
+        "first": "Siuneh"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32225527&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=961890&fr_id=13179"
+    },
+    {
       "teamName": "One Metro",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -72521,6 +72774,29 @@
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=965379&fr_id=13179"
     },
     {
+      "teamName": null,
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "2500",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32235216&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32235216",
+      "teamId": null,
+      "name": {
+        "isAnonymous": "false",
+        "last": "Loera",
+        "screenname": null,
+        "first": "Sylvia"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32235216&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": null
+    },
+    {
       "teamName": "Two Hearts, One Journey",
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
@@ -72864,6 +73140,29 @@
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32491390&fr_id=13179",
       "status": "active",
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=966424&fr_id=13179"
+    },
+    {
+      "teamName": "UCLAH-FPG - FCU Sole Train",
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
+      "goal": "10000",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32487696&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32487696",
+      "teamId": "973793",
+      "name": {
+        "isAnonymous": "false",
+        "last": "Cuevas",
+        "screenname": null,
+        "first": "Tania"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32487696&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=973793&fr_id=13179"
     },
     {
       "teamName": "One Metro",
@@ -79171,6 +79470,29 @@
       "teamName": null,
       "eventId": "13179",
       "ecommercePurchaseUrl": null,
+      "goal": "0",
+      "personalPagePrivate": "false",
+      "teamEcommercePurchaseUrl": null,
+      "amountRaised": "0",
+      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32299808&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
+      "aTeamCaptain": "false",
+      "consId": "32299808",
+      "teamId": null,
+      "name": {
+        "isAnonymous": "false",
+        "last": "Byrd",
+        "screenname": null,
+        "first": "Zenobia"
+      },
+      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
+      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32299808&fr_id=13179",
+      "status": "active",
+      "teamPageUrl": null
+    },
+    {
+      "teamName": null,
+      "eventId": "13179",
+      "ecommercePurchaseUrl": null,
       "goal": "3000",
       "personalPagePrivate": "false",
       "teamEcommercePurchaseUrl": null,
@@ -79419,328 +79741,6 @@
       "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32394636&fr_id=13179",
       "status": "active",
       "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=967094&fr_id=13179"
-    },
-    {
-      "teamName": null,
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "0",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32299808&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32299808",
-      "teamId": null,
-      "name": {
-        "isAnonymous": "false",
-        "last": "Byrd",
-        "screenname": null,
-        "first": "Zenobia"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32299808&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": null
-    },
-    {
-      "teamName": null,
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "10000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32503782&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32503782",
-      "teamId": null,
-      "name": {
-        "isAnonymous": "false",
-        "last": "Fox",
-        "screenname": null,
-        "first": "Ryan"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32503782&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": null
-    },
-    {
-      "teamName": null,
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "10000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32514981&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32514981",
-      "teamId": null,
-      "name": {
-        "isAnonymous": "false",
-        "last": "Galaviz",
-        "screenname": null,
-        "first": "Sarah"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32514981&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": null
-    },
-    {
-      "teamName": "PMI CCMG HONEY BUNCHES",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32225527&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32225527",
-      "teamId": "961890",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Davoodian",
-        "screenname": null,
-        "first": "Siuneh"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32225527&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=961890&fr_id=13179"
-    },
-    {
-      "teamName": null,
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "2500",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32235216&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32235216",
-      "teamId": null,
-      "name": {
-        "isAnonymous": "false",
-        "last": "Loera",
-        "screenname": null,
-        "first": "Sylvia"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32235216&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": null
-    },
-    {
-      "teamName": "UCLAH-FPG - FCU Sole Train",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "10000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32487696&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32487696",
-      "teamId": "973793",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Cuevas",
-        "screenname": null,
-        "first": "Tania"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32487696&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=973793&fr_id=13179"
-    },
-    {
-      "teamName": null,
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32300232&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32300232",
-      "teamId": null,
-      "name": {
-        "isAnonymous": "false",
-        "last": "Collins",
-        "screenname": null,
-        "first": "Keith"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32300232&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": null
-    },
-    {
-      "teamName": "Gensler LA",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "500000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "65030",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32274528&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32274528",
-      "teamId": "971703",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Farrell",
-        "screenname": null,
-        "first": "Kelly"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32274528&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=971703&fr_id=13179"
-    },
-    {
-      "teamName": "Heart &amp; Revenue in motion",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32477449&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32477449",
-      "teamId": "997915",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Flores",
-        "screenname": null,
-        "first": "Mary"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32477449&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=997915&fr_id=13179"
-    },
-    {
-      "teamName": "AACN Chapter at UCLA",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32513861&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32513861",
-      "teamId": "977478",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Le",
-        "screenname": null,
-        "first": "Michael"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32513861&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=977478&fr_id=13179"
-    },
-    {
-      "teamName": "Stroke Team",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "10000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32328283&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32328283",
-      "teamId": "956832",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Martinez Garcia",
-        "screenname": null,
-        "first": "Guadalupe"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32328283&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=956832&fr_id=13179"
-    },
-    {
-      "teamName": "OHNS",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32302325&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32302325",
-      "teamId": "965379",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Miranda",
-        "screenname": null,
-        "first": "Diana"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32302325&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=965379&fr_id=13179"
-    },
-    {
-      "teamName": null,
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "0",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32204023&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32204023",
-      "teamId": null,
-      "name": {
-        "isAnonymous": "false",
-        "last": "Pemasa",
-        "screenname": null,
-        "first": "Natasha"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32204023&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": null
-    },
-    {
-      "teamName": "UCLAH AMB-OPS-CCN - Good Sole Hunting",
-      "eventId": "13179",
-      "ecommercePurchaseUrl": null,
-      "goal": "25000",
-      "personalPagePrivate": "false",
-      "teamEcommercePurchaseUrl": null,
-      "amountRaised": "5000",
-      "donationUrl": "https://www2.heart.org/site/Donation2?PROXY_ID=32517315&df_id=6363&PROXY_TYPE=20&FR_ID=13179",
-      "aTeamCaptain": "false",
-      "consId": "32517315",
-      "teamId": "969028",
-      "name": {
-        "isAnonymous": "false",
-        "last": "Salmeron",
-        "screenname": null,
-        "first": "Katherine"
-      },
-      "eventName": "2026 Greater Los Angeles Heart &amp; Stroke Walk",
-      "personalPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=personal&px=32517315&fr_id=13179",
-      "status": "active",
-      "teamPageUrl": "https://www2.heart.org/site/TR/HeartWalk/WSA-WesternStatesAffiliate?pg=team&team_id=969028&fr_id=13179"
     }
   ],
   "teams": [
